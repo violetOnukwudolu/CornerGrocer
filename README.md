@@ -1,3 +1,4 @@
+#  My Computer Science Portfolio
 # Corner Grocer Item Tracker (C++)
 
 A console program that reads a store's daily purchase file and reports how often each item was bought. Built for CS 210, Programming Languages, at Southern New Hampshire University.
@@ -33,3 +34,38 @@ Every function has a comment block that describes what it does, its parameters, 
 - `CornerGrocer.cpp`: main program and menu
 - `GroceryItem.h` and `GroceryItem.cpp`: the `GroceryItem` class
 - `project_three_input_file.txt`: sample purchase data
+
+---------------------------------------------------------------------------
+
+# CS-250: Software Development Lifecycle
+
+## Course Overview
+
+This course introduced me to the Software Development Life Cycle (SDLC), with a focus on Agile and Scrum practices. Through the SNHU Travel project, I explored different responsibilities within a Scrum team and learned how user stories, testing, communication, and changing requirements contribute to software development.
+
+## 1. Interpreting User Needs
+
+I interpret user needs by first understanding the problem the user is trying to solve and identifying the features that would provide value. I then break those needs into clear, manageable requirements that can be implemented and tested.
+
+User stories help because they describe a feature from the user's perspective and explain why it is important. They also provide a way to establish priorities and determine whether the completed feature meets expectations.
+
+In the SNHU Travel project, I worked with user stories involving a Top Five Destination List, personalized destination recommendations, and a maximum travel price. These stories helped guide the development and testing process and made it easier to understand what the application needed to accomplish.
+
+## 2. Developing Programs
+
+I approach program development by understanding the requirements before making changes, breaking the work into manageable tasks, and testing the software to confirm that it functions as expected. I also consider how new features or changes might affect existing functionality.
+
+In future development work, I hope to incorporate Agile practices such as Sprint Planning, regular communication, backlog prioritization, Sprint Reviews, and Retrospectives. These practices encourage continuous feedback, collaboration, and improvement. I also see the value of using a shared task board to track progress and make responsibilities visible to the team.
+
+## 3. Being a Good Team Member
+
+Being a good software development team member means taking responsibility for assigned tasks, communicating clearly, respecting other team members' contributions, and remaining open to feedback. It also means asking questions when requirements are unclear, sharing knowledge, and being willing to help resolve challenges.
+
+Working through the different Scrum roles in this course helped me understand that successful software development depends on collaboration. Product Owners, Scrum Masters, developers, and testers have different responsibilities, but they must work together toward a shared goal.
+
+## Portfolio Artifact
+
+**Project:** SNHU Travel – Sprint Review and Retrospective
+
+This document summarizes my experience applying Agile and Scrum practices throughout the CS-250 course, including the different Scrum roles, user stories, testing, changing requirements, and lessons learned.
+
